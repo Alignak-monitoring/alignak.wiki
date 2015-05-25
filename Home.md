@@ -63,7 +63,7 @@ Possible actions when the pull request has been reviewed:
   
 >git clone git@github.com:Alignak-monitoring/alignak.git
 
-2. in github interface fork the officiel repository in your account space (for example, we use myspace)
+2. in github interface fork the official repository in your account space (for example, we use myspace)
 
   TODO: screenshot
 
@@ -81,13 +81,13 @@ Possible actions when the pull request has been reviewed:
 
 >git checkout develop
 
-2. create a new branch in local for you feature or fix
+2. create a new branch in local for you feature or fix, branched of the develop branch :
 
->git branch master+nameofyourfeatureorfix
+>git branch nameofyourfeatureorfix
 
 3. go in this branch
 
->git checkout master+nameofyourfeatureofrix
+>git checkout nameofyourfeatureofrix
 
 4. write your code + tests ;)
 
@@ -109,7 +109,7 @@ the project
 
 8. when finished, push your branch in your forked repository
 
->git push myalignak master+nameofyourfeatureorfix:master+nameofyourfeatureorfix
+>git push myalignak nameofyourfeatureorfix nameofyourfeatureorfix
 
 9. Go in github and gituhp propose you to create pull request from your branch and the develop branch 
 of the official Alignak repository
@@ -122,7 +122,7 @@ Don't be affraid, It's very simple:
 
 1. in your local repository, go in the branch of your pull request 
 
->git checkout master+nameofyourfeatureoffix
+>git checkout nameofyourfeatureoffix
 
 2. make the changes and commit
 
@@ -131,7 +131,7 @@ Don't be affraid, It's very simple:
 
 3. update your local branch in your forked repository
 
->git push myalignak master+nameofyourfeatureoffix:master+nameofyourfeatureoffix
+>git push myalignak nameofyourfeatureoffix:nameofyourfeatureoffix
 
 4. your new commit is automatically added in the pull request
 
