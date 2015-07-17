@@ -9,8 +9,14 @@ We give info about files and folders of repository and procedure to commit.
 ### The most important to know
 
  * __alignak__ folder of python library Alignak
-   * 
- * __test__ forlder where you find all tests, used to maintain Alignak in a good health ;)
+ 
+ * __test__ folder where you find all tests, used to maintain Alignak in a good health ;)
+ * __doc__ folder : content generated with the following command 
+   
+   ```rm -rf doc/source/reference/* && sphinx-apidoc -o doc/source/reference/ alignak/ ```
+
+   Don't forget to run this command if you update docstring in Alignak.
+
  * __AUTHORS__ file where find all contributors of Alignak
 
 
