@@ -111,7 +111,7 @@ the project
 7. commit your changes
 
 >git add filex1 filex2 
-  git commit -t "message for the commit"
+  git commit -m "message for the commit"
 
 8. when finished, push your branch in your forked repository
 
@@ -133,7 +133,7 @@ Don't be affraid, It's very simple:
 2. make the changes and commit
 
 >git add filex1 filex2
-  git commit -t "message for the commit"
+  git commit -m "message for the commit"
 
 3. update your local branch in your forked repository
 
