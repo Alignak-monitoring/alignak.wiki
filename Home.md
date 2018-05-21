@@ -9,22 +9,20 @@ We give info about files and folders of repository and procedure to commit.
 ### The most important to know
 
  * __alignak__ folder of python library Alignak
- 
- * __test__ folder where you find all tests, used to maintain Alignak in a good health ;)
+ * __bin__ folder for the distro packaging (man pages, systemd scripts, ...)
+ * __dev__ folder that contains some useful scripts to run alignak
  * __doc__ folder : content generated with the following command 
    
    ```rm -rf doc/source/reference/* && sphinx-apidoc -o doc/source/reference/ alignak/ ```
 
    Don't forget to run this command if you update docstring in Alignak.
 
- * __AUTHORS__ file where find all contributors of Alignak
-
+ * __etc__ folder for the default shipped configuration
+ * __test__ folder where you find all tests, used to maintain Alignak in a good health ;)
 
 ### other less important
 
- * __libexec__ some scripts useful in some cases (nsca, libvirt...)
- * __manpages__ manpages of shinken commands
- * __setup.py__ file used to install Alignak (directly or througth pip)
+ * __setup.py__ file used to install Alignak (directly or through pip)
 
 ## Repository
 
@@ -34,12 +32,12 @@ We give info about files and folders of repository and procedure to commit.
 There is a minimal number of branches in the repository to be simple:
 
  * __master__ this branch is the branch of the current stable release
- * __develop__ this branch is the branch where add new features for the next stable release 
+ * __develop__ this branch is the branch where to add new features for the next stable release 
 
 
 ### Rule to commit
 
-Nobody commit code directly in the official repository (core developers included)!
+Nobody commits code directly in the official repository (core developers included)!
 We work only with pull request (PR).
 A pull request is:
 
@@ -47,14 +45,14 @@ A pull request is:
  * one feature or one fix only. If you have many features / fixes, create one pull request for each
  * contain tests (of course)
 
-When the pull request is created, one of core developers check your pull request.
+When the pull request is created, one of the core developers will review the pull request.
 
 Possible actions when the pull request has been reviewed:
 
   * it's ok, nice ;)
-    * core developper accept the pull request and merge it in the official repository
+    * core developper accept the pull request and merges it in the official repository (develop branch)
 
-  * it's not ok, core developper add comment in the pull request to inform the problem. This is some
+  * it's not ok, core developper add some comments in the pull request to inform the problem. This is some
  possible reasons:
     * tests not ok (each pull request run tests and you can see if your pull request not create problems)
     * tests are missing
