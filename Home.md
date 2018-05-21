@@ -1,4 +1,4 @@
-# Developper guide
+# Developer guide
 
 The goal of this guide is to help you to contribute to Alignak.
 We give info about files and folders of repository and procedure to commit.
@@ -23,6 +23,51 @@ We give info about files and folders of repository and procedure to commit.
 ### other less important
 
  * __setup.py__ file used to install Alignak (directly or through pip)
+
+## Packaging
+
+### Python packaging
+
+```
+# Set Alignak version in alignak/version.py
+VERSION = "1.1.0rc0"
+
+# In alignak repo main directory:
+python setup.py sdist
+
+# Upload the package to the test pypi
+twine upload --repository-url https://test.pypi.org/legacy/ dist/alignak-1.1.0rc0.tar.gz
+
+# Test packaging
+sudo pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple alignak==1.1.0rc0
+...
+...
+Successfully installed CherryPy-15.0.0 alignak-1.1.0b0 backports.functools-lru-cache-1.5 certifi-2018.4.16 chardet-3.0.4 cheroot-6.3.1 docopt-0.6.2 idna-2.6 importlib-1.0.4 more-itertools-4.1.0 numpy-1.14.3 portend-2.2 psutil-5.4.5 pytz-2018.4 requests-2.18.4 setproctitle-1.1.10 six-1.11.0 tempora-1.11 termcolor-1.1.0 ujson-1.35 urllib3-1.22
+
+# Check files copy
+ls -al /usr/local/etc/alignak
+# Contains the default configuration files (same as the etc repo directory)
+
+```
+
+### Distro packaging
+Using the fpm tool, see https://github.com/jordansissel/fpm
+```
+# Installing
+sudo apt-get install ruby ruby-dev rubygems build-essential
+sudo gem install --no-ri --no-rdoc fpm
+
+# Packaging
+sudo pip install virtualenv virtualenv-tools
+sudo pip install --upgrade distribute
+
+# Get Alignak repo
+git clone http://github.com/alignak-monitoring/alignak
+cd alignak
+# Build package from a virtualenv
+./package.sh test
+# package.sh is commented for all options
+```
 
 ## Repository
 
