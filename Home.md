@@ -28,6 +28,8 @@ We give info about files and folders of repository and procedure to commit.
 
 ## Packaging
 
+The application packaging is done during the Travis CI build process... here is an abstract.
+
 ### Python packaging
 
 ```
@@ -84,13 +86,14 @@ There is a minimal number of branches in the repository to be simple:
 
 ### Rule to commit
 
-Nobody commits code directly in the official repository (core developers included)!
-We work only with pull request (PR).
+Nobody commits code directly in the main branches of the official repository (core developers included)! We work only with pull requests (PR).
+
 A pull request is:
 
  * a branch on a forked repository of alignak (in this case, a forked version in your github repository)
  * one feature or one fix only. If you have many features / fixes, create one pull request for each
- * contain tests (of course)
+ * some tests (of course) for the fix or feature
+ * one (or max 2) commits for the fix/feature and tests to keep the git history simple
 
 When the pull request is created, one of the core developers will review the pull request.
 
