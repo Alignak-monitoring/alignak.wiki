@@ -18,11 +18,13 @@ We give info about files and folders of repository and procedure to commit.
    Don't forget to run this command if you update docstring in Alignak.
 
  * __etc__ folder for the default shipped configuration
- * __test__ folder where you find all tests, used to maintain Alignak in a good health ;)
+ * __tests__ folder where for unit tests, used to maintain Alignak in a good health ;)
+ * __tests_integ__ folder for nitegration tests. Tests that start one or more daemons to check overall behavior.
 
 ### other less important
 
  * __setup.py__ file used to install Alignak (directly or through pip)
+ * __.travis.yml__ configuration for the Travis CI tests nd deployments
 
 ## Packaging
 
@@ -57,7 +59,7 @@ Using the fpm tool, see https://github.com/jordansissel/fpm
 sudo apt-get install ruby ruby-dev rubygems build-essential
 sudo gem install --no-ri --no-rdoc fpm
 
-# Packaging
+# Packaging (not always useful...)
 sudo pip install virtualenv virtualenv-tools
 sudo pip install --upgrade distribute
 
