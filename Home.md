@@ -68,9 +68,14 @@ sudo pip install --upgrade distribute
 # Get Alignak repo
 git clone http://github.com/alignak-monitoring/alignak
 cd alignak
-# Build package from a virtualenv
-./package.sh test
-# package.sh is commented for all options
+# Build package and update bintray json file
+./package.sh branch_name python_version package_type
+# package.sh script is commented for all command line options
+# - branch name: master, develop, other...
+# - python version:
+#   2.7, 3.5 (when called from the Travis build, it is the most recent python 3 version)
+# - package type:
+#   deb (default), rpm, ...
 ```
 
 ## Repository
@@ -196,4 +201,4 @@ We have multiple ways to chat:
  * IRC, channel #alignak on freenode
  * mailing list developers
  * gitter on github
- * github issues for questions of new features / fixes
+ * github issues for questions or new features / fixes
